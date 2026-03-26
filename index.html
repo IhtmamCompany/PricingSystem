@@ -138,22 +138,22 @@
                             </thead>
                             <tbody class="text-slate-700 text-sm md:text-base">
                                 <tr id="tier1" class="border-t border-slate-50 transition-all">
-                                    <td class="p-4">من 0 إلى 20 ريال</td>
+                                    <td class="p-4">من 0 إلى 19 ريال</td>
                                     <td class="p-4 font-mono font-bold text-blue-600">× 2.8</td>
                                     <td class="p-4 text-center text-emerald-600 font-bold">180%</td>
                                 </tr>
                                 <tr id="tier2" class="border-t border-slate-50">
-                                    <td class="p-4">من 21 إلى 100 ريال</td>
+                                    <td class="p-4">من 21 إلى 99 ريال</td>
                                     <td class="p-4 font-mono font-bold text-blue-600">× 2.0</td>
                                     <td class="p-4 text-center text-emerald-600 font-bold">100%</td>
                                 </tr>
                                 <tr id="tier3" class="border-t border-slate-50">
-                                    <td class="p-4">من 101 إلى 300 ريال</td>
+                                    <td class="p-4">من 100 إلى 299 ريال</td>
                                     <td class="p-4 font-mono font-bold text-blue-600">× 1.6</td>
                                     <td class="p-4 text-center text-emerald-600 font-bold">60%</td>
                                 </tr>
                                 <tr id="tier4" class="border-t border-slate-50">
-                                    <td class="p-4">من 301 إلى 700 ريال</td>
+                                    <td class="p-4">من 300 إلى 699 ريال</td>
                                     <td class="p-4 font-mono font-bold text-blue-600">× 1.35</td>
                                     <td class="p-4 text-center text-emerald-600 font-bold">35%</td>
                                 </tr>
@@ -202,10 +202,10 @@
             }
 
             // Logic Core
-            if(cost <= 20) { mult = 2.8; tierId = "tier1"; text = "المنتجات الصغيرة: تطبيق معامل الربح الأعلى (×2.8)"; }
-            else if(cost <= 100) { mult = 2.0; tierId = "tier2"; text = "المنتجات المتوسطة: تطبيق معامل الربح (×2.0)"; }
-            else if(cost <= 300) { mult = 1.6; tierId = "tier3"; text = "المنتجات المتوسطة-العليا: تطبيق معامل الربح (×1.6)"; }
-            else if(cost <= 700) { mult = 1.35; tierId = "tier4"; text = "المنتجات المرتفعة: تطبيق معامل الربح (×1.35)"; }
+            if(cost <= 19) { mult = 2.8; tierId = "tier1"; text = "المنتجات الصغيرة: تطبيق معامل الربح الأعلى (×2.8)"; }
+            else if(cost <= 99) { mult = 2.0; tierId = "tier2"; text = "المنتجات المتوسطة: تطبيق معامل الربح (×2.0)"; }
+            else if(cost <= 299) { mult = 1.6; tierId = "tier3"; text = "المنتجات المتوسطة-العليا: تطبيق معامل الربح (×1.6)"; }
+            else if(cost <= 699) { mult = 1.35; tierId = "tier4"; text = "المنتجات المرتفعة: تطبيق معامل الربح (×1.35)"; }
             else { mult = 1.2; tierId = "tier5"; text = "المنتجات الفاخرة: تطبيق معامل الربح التنافسي (×1.2)"; }
 
             // Active State
